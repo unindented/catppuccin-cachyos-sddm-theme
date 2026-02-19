@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Catppuccin CachyOS
+Description=A Catppuccin themed SDDM greeter for CachyOS.
+License=CC-BY-SA
+Type=sddm-theme
+Version=0.1.0
+Screenshot=Screenshots/screenshot.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=catppuccin-cachyos
+Theme-API=2.0
+QtVersion=6
